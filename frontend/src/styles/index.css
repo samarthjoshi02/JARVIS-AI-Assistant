@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Orbitron:wght@400..900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-primary: #000000;
+  --bg-secondary: #050d1a;
+  --bg-panel: rgba(8, 20, 40, 0.7);
+  --bg-panel-solid: #081428;
+  --accent-blue: #00c8ff;
+  --accent-cyan: #00fff7;
+  --accent-gold: #ffa500;
+  --accent-red: #ff3333;
+  --text-primary: #e0f4ff;
+  --text-dim: #608fa8;
+  --border-glow: rgba(0, 200, 255, 0.25);
+  
+  --font-hud: 'Orbitron', sans-serif;
+  --font-main: 'Rajdhani', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --hud-glow-shadow: 0 0 10px rgba(0, 200, 255, 0.2), inset 0 0 10px rgba(0, 200, 255, 0.1);
+  --hud-glow-text: 0 0 8px rgba(0, 200, 255, 0.5);
+  --hud-glow-red-text: 0 0 8px rgba(255, 51, 51, 0.5);
+  --hud-glow-gold-text: 0 0 8px rgba(255, 165, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent-blue) rgba(5, 13, 26, 0.5);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(5, 13, 26, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-blue);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-cyan);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  font-size: 16px;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  color: inherit;
+}
+
+/* Utility Glow classes */
+.glow-text {
+  text-shadow: var(--hud-glow-text);
+}
+.glow-text-red {
+  text-shadow: var(--hud-glow-red-text);
+  color: var(--accent-red) !important;
+}
+.glow-text-gold {
+  text-shadow: var(--hud-glow-gold-text);
+  color: var(--accent-gold) !important;
+}
+.glow-border {
+  border: 1px solid var(--accent-blue);
+  box-shadow: var(--hud-glow-shadow);
+}
+.glow-border-red {
+  border: 1px solid var(--accent-red);
+  box-shadow: 0 0 10px rgba(255, 51, 51, 0.2), inset 0 0 10px rgba(255, 51, 51, 0.1);
+}
+
+/* Hexagon background helper */
+.hex-grid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle at center, rgba(5, 13, 26, 0.8) 0%, rgba(0, 0, 0, 0.95) 100%),
+    repeating-linear-gradient(0deg, rgba(0, 200, 255, 0.03) 0px, rgba(0, 200, 255, 0.03) 1px, transparent 1px, transparent 30px),
+    repeating-linear-gradient(90deg, rgba(0, 200, 255, 0.03) 0px, rgba(0, 200, 255, 0.03) 1px, transparent 1px, transparent 30px);
+  z-index: 0;
+  pointer-events: none;
+}
