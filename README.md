@@ -1,3 +1,7 @@
+"Wake up, Daddy's home!" ⚡
+
+J.A.R.V.I.S. (Just A Rather Very Intelligent System) is a futuristic AI assistant inspired by Iron Man, combining conversational AI, voice interaction, computer vision, document intelligence, and developer tools into a single immersive experience powered by Google Gemini.
+
 # ⚡ J.A.R.V.I.S. — Personal AI Super-Assistant
 
 This repository contains J.A.R.V.I.S., an Iron Man-inspired AI assistant featuring a high-tech HUD visual dashboard, conversational memory (via Gemini 2.5 Flash), voice commands, multimodal image diagnostics, code syntax debugging, and PDF document summarization.
